@@ -65,6 +65,5 @@
   "preferredNotifChannel": "notifications_disabled",
   "teammateMode": "tmux",
   "agentPushNotifEnabled": true,
-  "skipAutoPermissionPrompt": true,
-  "voiceEnabled": true
+  "skipAutoPermissionPrompt": true
 }

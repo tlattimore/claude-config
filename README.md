@@ -32,3 +32,7 @@ claude-config/
 
 To remove: delete the file, then run `./setup.sh` to clean up the broken symlink.
 
+## Tools
+
+- [GitLab CLI (glab)](https://gitlab.com/gitlab-org/cli/#installation) — used by the `push`, `address-comments`, and `code-reviewer` commands/agents.
+
