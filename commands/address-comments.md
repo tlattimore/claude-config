@@ -61,8 +61,10 @@ When additional context is provided in `$ARGUMENTS`, use it to guide implementat
 
 3. Summarize what was done for each comment.
 
+
 ## Guidelines
 
 - Make minimal, focused changes that directly address the feedback
 - Use a single commit for the MR as much as possible, with a conventional complete detail of what's been done in the commit as description
 - If a comment suggests a change you disagree with, explain your reasoning
+- Do not respond to comments in GitLab for me. Ever. Give me a summary of each change, one comment at a time, so I can respond if necessary.

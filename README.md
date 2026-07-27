@@ -5,7 +5,7 @@ A shared repository for managing [Claude Code](https://docs.anthropic.com/en/doc
 ## Quick Start
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/tlattimore/claude-config.git
 cd claude-config
 ./setup.sh
 ```
@@ -32,6 +32,3 @@ claude-config/
 
 To remove: delete the file, then run `./setup.sh` to clean up the broken symlink.
 
-## Tools
-
-- [GitLab CLI (glab)](https://gitlab.com/gitlab-org/cli/#installation) — used by `push` and `address-comments` commands.
